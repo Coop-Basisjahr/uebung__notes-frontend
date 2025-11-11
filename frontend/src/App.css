@@ -1,0 +1,60 @@
+h1 {
+  text-align: center;
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.add-note {
+  display: flex;
+  gap: 1rem;
+  margin: 1rem;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: calc(100% - 2rem);
+}
+
+.add-note #new-note {
+  flex-grow: 1;
+}
+
+/* Displaying note */
+.note {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 20rem;
+  border: 1px solid black;
+  border-radius: 1rem;
+  padding: 1.6rem 2rem;
+  position: relative;
+}
+
+.note .title {
+  font-weight: bold;
+}
+
+.note .delete {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+}
+
+.note .form {
+  display: none;
+}
+
+/* Editing note */
+
+.note.edit .display {
+  display: none;
+}
+
+.note.edit .form {
+  display: block;
+}
